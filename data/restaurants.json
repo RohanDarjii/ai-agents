@@ -1,0 +1,512 @@
+[
+  {
+    "id": 1,
+    "name": "Rhine Spice Kitchen",
+    "location": "Koblenz, Germany",
+    "cuisine": "Indian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Samosa",
+        "price": 5.5
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 9.9
+      },
+      {
+        "name": "Butter Chicken",
+        "price": 15.9
+      },
+      {
+        "name": "Dal Makhani",
+        "price": 12.5
+      },
+      {
+        "name": "Garlic Naan",
+        "price": 3.9
+      },
+      {
+        "name": "Mango Lassi",
+        "price": 4.5
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 2,
+    "name": "Moselle Pizza House",
+    "location": "Koblenz, Germany",
+    "cuisine": "Italian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Bruschetta",
+        "price": 6.5
+      },
+      {
+        "name": "Margherita Pizza",
+        "price": 10.9
+      },
+      {
+        "name": "Mushroom Pizza",
+        "price": 12.9
+      },
+      {
+        "name": "Penne Arrabbiata",
+        "price": 11.9
+      },
+      {
+        "name": "Tiramisu",
+        "price": 6.5
+      },
+      {
+        "name": "Espresso",
+        "price": 2.5
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 3,
+    "name": "Old Town Burger Lab",
+    "location": "Koblenz, Germany",
+    "cuisine": "American",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Classic Cheeseburger",
+        "price": 12.5
+      },
+      {
+        "name": "Crispy Chicken Burger",
+        "price": 13.5
+      },
+      {
+        "name": "Veggie Burger",
+        "price": 12.9
+      },
+      {
+        "name": "French Fries",
+        "price": 4.5
+      },
+      {
+        "name": "Onion Rings",
+        "price": 5.5
+      },
+      {
+        "name": "Vanilla Milkshake",
+        "price": 5.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 4,
+    "name": "Green Ferry Bistro",
+    "location": "Koblenz, Germany",
+    "cuisine": "Vegetarian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Roasted Vegetable Bowl",
+        "price": 12.9
+      },
+      {
+        "name": "Falafel Wrap",
+        "price": 9.5
+      },
+      {
+        "name": "Lentil Soup",
+        "price": 6.9
+      },
+      {
+        "name": "Avocado Salad",
+        "price": 11.9
+      },
+      {
+        "name": "Vegan Brownie",
+        "price": 5.5
+      },
+      {
+        "name": "Fresh Lemonade",
+        "price": 4.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 5,
+    "name": "Rhein Garden Table",
+    "location": "Koblenz, Germany",
+    "cuisine": "German",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Potato Soup",
+        "price": 6.5
+      },
+      {
+        "name": "Pork Schnitzel",
+        "price": 17.9
+      },
+      {
+        "name": "Käsespätzle",
+        "price": 13.5
+      },
+      {
+        "name": "Grilled Bratwurst",
+        "price": 11.9
+      },
+      {
+        "name": "Apple Strudel",
+        "price": 6.5
+      },
+      {
+        "name": "Apple Spritzer",
+        "price": 3.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 6,
+    "name": "Lantern Wok Corner",
+    "location": "Koblenz, Germany",
+    "cuisine": "Asian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Vegetable Spring Rolls",
+        "price": 5.9
+      },
+      {
+        "name": "Chicken Fried Rice",
+        "price": 12.5
+      },
+      {
+        "name": "Tofu Noodles",
+        "price": 12.9
+      },
+      {
+        "name": "Red Thai Curry",
+        "price": 14.5
+      },
+      {
+        "name": "Edamame",
+        "price": 5.5
+      },
+      {
+        "name": "Jasmine Tea",
+        "price": 3.5
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 7,
+    "name": "Main Masala Table",
+    "location": "Frankfurt, Germany",
+    "cuisine": "Indian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Onion Bhaji",
+        "price": 5.9
+      },
+      {
+        "name": "Chicken Tikka Masala",
+        "price": 16.5
+      },
+      {
+        "name": "Palak Paneer",
+        "price": 14.5
+      },
+      {
+        "name": "Vegetable Biryani",
+        "price": 13.9
+      },
+      {
+        "name": "Plain Naan",
+        "price": 3.5
+      },
+      {
+        "name": "Gulab Jamun",
+        "price": 5.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 8,
+    "name": "Skyline Mezze Corner",
+    "location": "Frankfurt, Germany",
+    "cuisine": "Middle Eastern",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Hummus",
+        "price": 6.9
+      },
+      {
+        "name": "Falafel Plate",
+        "price": 12.9
+      },
+      {
+        "name": "Chicken Shawarma",
+        "price": 13.5
+      },
+      {
+        "name": "Tabbouleh",
+        "price": 7.9
+      },
+      {
+        "name": "Baklava",
+        "price": 5.5
+      },
+      {
+        "name": "Mint Tea",
+        "price": 3.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 9,
+    "name": "Main River Sushi Studio",
+    "location": "Frankfurt, Germany",
+    "cuisine": "Japanese",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Miso Soup",
+        "price": 4.5
+      },
+      {
+        "name": "Salmon Nigiri",
+        "price": 7.9
+      },
+      {
+        "name": "Avocado Maki",
+        "price": 6.5
+      },
+      {
+        "name": "Chicken Teriyaki Bowl",
+        "price": 15.5
+      },
+      {
+        "name": "Vegetable Tempura",
+        "price": 9.5
+      },
+      {
+        "name": "Green Tea",
+        "price": 3.5
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 10,
+    "name": "Cathedral Pasta Bar",
+    "location": "Cologne, Germany",
+    "cuisine": "Italian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Caprese Salad",
+        "price": 9.5
+      },
+      {
+        "name": "Spaghetti Carbonara",
+        "price": 14.9
+      },
+      {
+        "name": "Pesto Gnocchi",
+        "price": 13.9
+      },
+      {
+        "name": "Quattro Formaggi Pizza",
+        "price": 14.5
+      },
+      {
+        "name": "Panna Cotta",
+        "price": 6.5
+      },
+      {
+        "name": "Cappuccino",
+        "price": 3.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 11,
+    "name": "Rhein Taco Yard",
+    "location": "Cologne, Germany",
+    "cuisine": "Mexican",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Guacamole and Chips",
+        "price": 7.9
+      },
+      {
+        "name": "Chicken Tacos",
+        "price": 12.9
+      },
+      {
+        "name": "Bean Burrito",
+        "price": 12.5
+      },
+      {
+        "name": "Vegetable Quesadilla",
+        "price": 11.9
+      },
+      {
+        "name": "Churros",
+        "price": 5.9
+      },
+      {
+        "name": "Lime Soda",
+        "price": 4.5
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 12,
+    "name": "Spree Curry Studio",
+    "location": "Berlin, Germany",
+    "cuisine": "Indian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Aloo Tikki",
+        "price": 5.9
+      },
+      {
+        "name": "Chana Masala",
+        "price": 12.9
+      },
+      {
+        "name": "Chicken Korma",
+        "price": 16.9
+      },
+      {
+        "name": "Paneer Butter Masala",
+        "price": 15.5
+      },
+      {
+        "name": "Jeera Rice",
+        "price": 4.9
+      },
+      {
+        "name": "Masala Chai",
+        "price": 3.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 13,
+    "name": "Berlin Cedar Grill",
+    "location": "Berlin, Germany",
+    "cuisine": "Mediterranean",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Baba Ganoush",
+        "price": 7.5
+      },
+      {
+        "name": "Lamb Kofta Plate",
+        "price": 17.5
+      },
+      {
+        "name": "Grilled Halloumi",
+        "price": 13.9
+      },
+      {
+        "name": "Fattoush Salad",
+        "price": 9.5
+      },
+      {
+        "name": "Rice Pudding",
+        "price": 5.9
+      },
+      {
+        "name": "Pomegranate Juice",
+        "price": 4.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 14,
+    "name": "Isar Veggie Kitchen",
+    "location": "Munich, Germany",
+    "cuisine": "Vegetarian",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Pumpkin Soup",
+        "price": 7.5
+      },
+      {
+        "name": "Mushroom Risotto",
+        "price": 16.5
+      },
+      {
+        "name": "Chickpea Curry",
+        "price": 14.5
+      },
+      {
+        "name": "Grilled Vegetable Sandwich",
+        "price": 11.9
+      },
+      {
+        "name": "Carrot Cake",
+        "price": 5.9
+      },
+      {
+        "name": "Ginger Lemonade",
+        "price": 4.9
+      }
+    ],
+    "fictional": true
+  },
+  {
+    "id": 15,
+    "name": "Alpine Pretzel Table",
+    "location": "Munich, Germany",
+    "cuisine": "German",
+    "currency": "EUR",
+    "menu": [
+      {
+        "name": "Pretzel",
+        "price": 3.5
+      },
+      {
+        "name": "Obatzda",
+        "price": 8.5
+      },
+      {
+        "name": "Roast Chicken",
+        "price": 17.5
+      },
+      {
+        "name": "Potato Dumplings",
+        "price": 9.9
+      },
+      {
+        "name": "Kaiserschmarrn",
+        "price": 12.5
+      },
+      {
+        "name": "Apple Juice",
+        "price": 4.5
+      }
+    ],
+    "fictional": true
+  }
+]
